@@ -4,16 +4,16 @@
 M.Sc. Data Science (Chandigarh University, 2026) · Scopus-published researcher on LLM agents · India, open to remote
 </p>
 <p align="center">
-<a href="https://www.linkedin.com/in/your-link">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/gurleen-singh-bhatia">LinkedIn</a> ·
 <a href="mailto:gurleensingh1608@gmail.com">Email</a> ·
-<a href="https://your-portfolio-link">Portfolio</a>
+<a href="https://gurleensingh1608-ai.lovable.app/">Portfolio</a>
 </p>
 
 ---
 
 ### 🧭 About me
 
-- 🤖 I build **LLM agents** with LangGraph, MCP, tool calling and human-in-the-loop review, and I measure how well they work.
+- 🤖 I build **LLM agents** with LangGraph, MChP, tool calling and human-in-the-loop review, and I measure how well they work.
 - 📊 I use **Python, SQL and statistics** to turn raw data into clear answers.
 - 📄 I co-authored a **Scopus-indexed paper** comparing small LLMs (Gemini, Llama, Qwen) as autonomous agents inside the Model Context Protocol.
 - 🎯 I'm looking for **AI Analyst / Data Analyst / GenAI** roles.
