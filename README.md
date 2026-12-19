@@ -1,59 +1,78 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Gurleen+Singh+Bhatia+👋;Agentic+AI+%26+RAG+Developer;Data+Science+Graduate+Student;Full-Stack+Engineer" alt="Typing SVG" />
-
-**Building advanced multi-agent systems, local-first LLM integrations, and modern web apps.**
-📍 Jamshedpur, India 🇮🇳 • 🎓 Master's in Data Science at Chandigarh University
-
+<h2 align="center">Hi, I'm Gurleen Singh Bhatia 👋</h2>
+<p align="center"><b>AI & Data Analyst</b> · I build AI agents and use data to answer real questions</p>
 <p align="center">
-  <a href="https://linkedin.com/in/gurleen-singh-bhatia"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://me.developers.google.com/u/gurleen-singh-bhatia"><img src="https://img.shields.io/badge/Google_Developers-4285F4.svg?style=for-the-badge&logo=google&logoColor=white" alt="Google Developers"></a>
-  <a href="https://kaggle.com/gurleensinghbhatia"><img src="https://img.shields.io/badge/Kaggle-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://www.leetcode.com/gurleensingh1608"><img src="https://img.shields.io/badge/LeetCode-FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <a href="https://www.hackerrank.com/gurleen07"><img src="https://img.shields.io/badge/HackerRank-2EC866.svg?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
+M.Sc. Data Science (Chandigarh University, 2026) · Scopus-published researcher on LLM agents · India, open to remote
+</p>
+<p align="center">
+<a href="https://www.linkedin.com/in/your-link">LinkedIn</a> ·
+<a href="mailto:gurleensingh1608@gmail.com">Email</a> ·
+<a href="https://your-portfolio-link">Portfolio</a>
 </p>
 
-</div>
+---
+
+### 🧭 About me
+
+- 🤖 I build **LLM agents** with LangGraph, MCP, tool calling and human-in-the-loop review, and I measure how well they work.
+- 📊 I use **Python, SQL and statistics** to turn raw data into clear answers.
+- 📄 I co-authored a **Scopus-indexed paper** comparing small LLMs (Gemini, Llama, Qwen) as autonomous agents inside the Model Context Protocol.
+- 🎯 I'm looking for **AI Analyst / Data Analyst / GenAI** roles.
 
 ---
 
-### 🚀 Featured Engineering & Projects
+### 🚀 Featured projects
 
-| Project | Description | Core Tech |
-| :--- | :--- | :--- |
-| **[Cafe Foundry](https://cafefoundry.vercel.app/)** | A modern web application completely "vibe-coded" using natural language AI tools, showcasing rapid AI-assisted development. | Next.js, Vibe Coding |
-| **[Omni-Sentinel-RAG](https://github.com/GurleenSingh0701/Omni-Sentinel-RAG)** | Local-first agentic monitoring system for secure, zero-cost inference. | LangGraph, Ollama |
-| **[Aura-UX](https://github.com/GurleenSingh0701/Aura-UX)** | Synthetic intelligence system for predictive user simulation and UX testing. | Pydantic, LangGraph |
-| **[Titan](https://github.com/GurleenSingh0701/Titan)** | Advanced GraphRAG implementation for enhanced context retrieval and reasoning. | RAG, Graph DBs |
-| **[Custom MCP Server](https://github.com/GurleenSingh0701)** | Automated local platform for data science and software engineering tasks. | MCP, Agents |
-| **[Password Manager](https://github.com/GurleenSingh0701/Password-Manager)** | Secure, encrypted password manager built with a modern frontend stack. | Next.js, TypeScript |
-| **[College Chat App](https://github.com/GurleenSingh0701/college-project)** | Real-time chat application featuring persistent messaging. | TypeScript, CSS |
-| **[Netflix Clone](https://github.com/GurleenSingh0701/Netflix_clone)** | Frontend clone showcasing responsive UI and media data fetching. | React, Firebase |
+| Project | What it does | Results |
+|---|---|---|
+| 🔎 **[CompanyScout](https://github.com/gurleenSingh0701/companyscout)** | A multi-agent company research assistant. A Researcher agent calls tools from **my own MCP server** (news, Wikipedia, stock data), an Analyst writes a SWOT, **a human approves**, then a Writer makes the brief. | 10/10 test companies · **13.5 s** and **$0.009** per brief · LangSmith tracing |
+| 📈 **[TrendLens](https://github.com/gurleenSingh0701/trendlens)** | An AI data analyst for AI research trends. Ask in plain English; a **LangGraph text-to-SQL agent** writes, checks and runs the SQL over **145K arXiv papers** and Hugging Face data. | **18/20** correct · **5/5** on new questions · **5/5** unsafe queries blocked · 2.8 s median |
+| 🎬 **[YouTube Shorts Study](https://github.com/gurleenSingh0701/youtube-shorts-study)** | Does better content quality bring more views? I analysed **25,290 Shorts from 34 channels**, with an LLM labelling quality. | LLM labeller **82%** accurate · quality had no real effect on views (**p = 0.87**) |
+| 📬 **[Smart Inbox Agent](https://github.com/gurleenSingh0701/smart-inbox-agent)** · [Live](https://inbox-agent.streamlit.app/) | Sorts emails into 3 priority levels and turns meeting requests into conflict-free calendar slots, with **human review** (LangGraph interrupts). | Gmail + Google Calendar · multi-user OAuth |
+| 🧾 **[InvoiceWise](https://github.com/gurleenSingh0701/invoicewise)** | Turns scanned purchase bills into structured records with **OCR** and pushes them to **Zoho Books** and Excel. | Queues, throttling and retries for rate-limited APIs |
+
+<details>
+<summary><b>More projects</b></summary>
+
+- 🎥 **VideoMind** · [Live](https://video-analyser-123.web.app/) turns videos into summaries, notes, flashcards, timelines and Q&A, grounded in the transcript (Gemini, Firebase).
+
+</details>
+
 ---
 
-### 💻 Tech Stack & Tools
+### 📄 Research
 
-<div align="center">
+**Unlocking the Potential of Small-to-Medium LLMs in Autonomous Agent Architectures: A Comparative Analysis of Gemini, Llama, and Qwen**
+*GRENZE International Journal of Engineering and Technology*, Vol. 12, Issue 2, 2026 · Scopus-indexed · [Abstract](https://thegrenze.com/abstract/journal/7854) · [Scopus](https://www.scopus.com/pages/publications/105047272377)
 
-**Agentic AI & Data Science**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+- Evaluated sub-10B LLMs as tool-using agents inside the **Model Context Protocol (MCP)**.
+- Co-built the **Complete-MCP benchmark** for tool calling, multi-step tasks and multi-hop reasoning.
+- Reached **over 80% task success** on local hardware, with no data leaving the machine.
 
-**Full-Stack Development**<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+---
 
-**Architecture & Tools**<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+### 🛠️ Skills
 
-</div>
+| Area | Tools |
+|---|---|
+| **AI & agents** | LangGraph · LangChain · MCP · Tool calling · RAG · Structured outputs · LLM evaluation · Prompt engineering |
+| **LLMs** | Groq · Google Gemini · Ollama |
+| **Data & analysis** | Python · SQL · Pandas · DuckDB · Statistics · Data visualisation |
+| **Apps & backend** | Streamlit · FastAPI · Pydantic · Firebase · REST APIs · OAuth |
+| **Tools** | Git · GitHub · Docker · Linux |
+
+---
+
+### 🎓 Education
+
+- **M.Sc. Data Science**, Chandigarh University · 2024–2026 · Machine Learning, Statistics, Linear Algebra
+- **BCA**, Arka Jain University · 2021–2024 · CGPA 8.70
+
+### 🏆 Achievements
+
+- **HackerRank Orchestrate** (Sep 2026): submission ranked in the **top 23%** of participants
+- Certifications: Google Cloud Generative AI (5 courses) · Kaggle (Machine Learning, Pandas) · IBM Python for Data Science
+- Forage job simulations: BCG X Data Science · Accenture Data Analytics & Visualization
+
+---
+
+<p align="center">📫 Open to AI Analyst, Data Analyst and GenAI roles · <a href="mailto:gurleensingh1608@gmail.com">gurleensingh1608@gmail.com</a></p>
